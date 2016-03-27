@@ -1,4 +1,4 @@
-* Diablo type game with [isometric](http://gamedevelopment.tutsplus.com/tutorials/creating-isometric-worlds-a-primer-for-game-developers--gamedev-6511) projection.
+* Diablo type game with isometricprojection.[1](http://gamedevelopment.tutsplus.com/tutorials/creating-isometric-worlds-a-primer-for-game-developers--gamedev-6511)
 * 800x600px total window, 780x450 map area, 10px border up and sides, the rest for menu.(do we see the whole map or a portion of it at a time?)
 * is this a labyrinth (get to tile x,y to get to the next level) or kill all monsters on level to go further game? (need spawn and optional exit tile locations)
 * players( 1 or 2?)
