@@ -1,7 +1,7 @@
 * Diablo type game with isometric projection.[1](http://gamedevelopment.tutsplus.com/tutorials/creating-isometric-worlds-a-primer-for-game-developers--gamedev-6511)
 
 * 800x600px total window, 780x450 map area, 10px border up and sides, the rest for menu.
-(do we see the whole map or a portion of it at a time?)
+    1. (do we see the whole map or a portion of it at a time?)
 
 
 * is this a labyrinth 
@@ -10,18 +10,18 @@
     1. (do we have Fog of war?)
 
 * players
-1. ( 1 or 2?)
-1. (what is the attack mode?)
-1. (how do they move? number key pad?)
+    1. ( 1 or 2?)
+    1. (what is the attack mode?)
+    1. (how do they move? number key pad?)
 
 * 3 types of bad guys
-1. (easy, medium, hard?)
+    1. (easy, medium, hard?)
 
 * 3 types of helps 
-1. (health boost, attack boost, random teleport)
+    1. (health boost, attack boost, random teleport)
 
 * 3 types of tiles 
-1. (grass, wall, quicksand?)
+    1. (grass, wall, quicksand?)
 
 extra features:
 * weapon drops?
