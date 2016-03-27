@@ -8,13 +8,17 @@
 * To get to next level: 
     1. (is this a "labyrinth" i.e figure out how to get to tile x,y to get to the next level)(need spawn and exit tiles for player, spawn tiles for monsters)
 
-        -? first level will be straight line with few branches for "hidden" items. At the end the Boss :) 
-        -? second several branches something like labyrinth /full area clear => more experience/ the boss will be more equivalent
-        -? last area ... without branches .... one big map /kill'em all and go to boss or kill several monsters and go to the boss
+        
+    -? first level will be straight line with few branches for "hidden" items. At the end the Boss :) 
+        
+    -? second several branches something like labyrinth /full area clear => more experience/ the boss will be more equivalent
+       
+     -? last area ... without branches .... one big map /kill'em all and go to boss or kill several monsters and go to the boss
 
     1. (or is this a "kill all monsters on level" to go further game?)(need spawn tile for player, spawn tiles for monsters)
     1. (do we have Fog of war?)
-       -? player see some light radius around itself
+       
+      -? player see some light radius around itself
 
 * players
     1. ( 1 or 2?)
