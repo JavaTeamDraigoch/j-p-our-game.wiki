@@ -1,0 +1,12 @@
+* Diablo type game with isometric projection.
+* 800x600px total window, 780x450 map area, 10px border up and sides, the rest for menu.
+* is this a labyrinth (get to tile x,y to get to the next level) or kill all monsters on level to go further game?
+* players( 1 or 2?)
+* 3 types of bad guys(easy, medium, hard?)
+* 3 types of helps (health boost, attack boost, random teleport)
+* 3 types of tiles (grass, wall, quicksand)
+
+extra features:
+* weapon drops?
+* player/ monster classes
+
