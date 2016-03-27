@@ -2,6 +2,7 @@
 * 800x600px total window, 780x450 map area, 10px border up and sides, the rest for menu.(do we see the whole map or a portion of it at a time?)
 * is this a labyrinth (get to tile x,y to get to the next level) or kill all monsters on level to go further game? (need spawn and optional exit tile locations)
 * players( 1 or 2?)
+- what is the attack mode?
 * 3 types of bad guys(easy, medium, hard?)
 * 3 types of helps (health boost, attack boost, random teleport)
 * 3 types of tiles (grass, wall, quicksand)
