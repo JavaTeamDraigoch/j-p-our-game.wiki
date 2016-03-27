@@ -6,8 +6,8 @@
 
 * is this a labyrinth 
     1. (get to tile x,y to get to the next level)(need spawn and exit tiles)
-1.     (kill all monsters on level to go further game?)(need spawn tile)
-1.     (do we have Fog of war?)
+    1. (kill all monsters on level to go further game?)(need spawn tile)
+    1. (do we have Fog of war?)
 
 * players
 1. ( 1 or 2?)
