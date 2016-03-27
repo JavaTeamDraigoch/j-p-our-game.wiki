@@ -4,13 +4,13 @@ Design and implement a Java-based game by choice. It could be a well-known game 
 
 You, as a team, are free to decide what platforms, development tools and team collaboration tools will use. You might perform live meetings in SoftUni or at some other location, online meetings, use chat systems, organize mailing lists, Facebook groups, use project management tools, source control tools and any other technical and non-technical resources to build your project, but please work in team. Each team member should be able to prove his or her contribution at the project live defense. Remember that each team member will get equal score at the project public defense.
 
-General Requirements
+### General Requirements
 * Use Java – the entire work should be implemented in Java
 * GUI or console-based application
 * You may use some Java GUI library like Java FX, Swing or AWT
 * Work in team – all team members should contribute
 
-Deliverables
+### Deliverables
 
 Put the following in a ZIP archive and submit it (each team member submits the same file):
 * The complete source code of your project.
@@ -20,7 +20,7 @@ Put the following in a ZIP archive and submit it (each team member submits the s
 * * Contributions of each team member
 * Any other information (optionally)
 
-Assessment Criteria
+### Assessment Criteria
 * Functionality (rich functionality and higher complexity are scored higher) – 0…6 
 * Code structure (Class structure, Interfaces, proper Inheritance) – 0…6
 * Code quality (correct naming, code formatting, separation of concerns, etc.) – 0…10
@@ -28,7 +28,7 @@ Assessment Criteria
 * Bonus – 0…5
 
 
-Public Project Defense
+### Public Project Defense
 
 Each team will have to deliver a public defense of its work in front of the other students, trainers and assistants. Teams will have only 10 minutes for the following:
 
