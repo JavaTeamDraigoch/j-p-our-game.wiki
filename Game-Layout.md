@@ -5,8 +5,8 @@
     1. plan for three levels for this project.
 
 * To get to next level: 
-    1. (labyrinth! get to tile x,y to get to the next level)(need spawn and exit tiles)
-    1. (kill all monsters on level to go further game?)(need spawn tile)
+    1. (is this a "labyrinth" i.e figure out how to get to tile x,y to get to the next level)(need spawn and exit tiles for player, spawn tiles for monsters)
+    1. (or is this a "kill all monsters on level" to go further game?)(need spawn tile for player, spawn tiles for monsters)
     1. (do we have Fog of war?)
 
 * players
