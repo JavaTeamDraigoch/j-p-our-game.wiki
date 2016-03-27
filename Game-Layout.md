@@ -37,5 +37,5 @@ Diablo type [Java game](http://www.gametutorial.net/article/Java-game-framework)
     1. Wall (several types)
     1. Exit
 
-![](j-p-our-game/blob/master/design/BasicGrid-screen800x600.png)
-![](j-p-our-game/design/basicGrid20x20.png)
+![](https://github.com/JavaTeamDraigoch/j-p-our-game/blob/master/design/BasicGrid-screen800x600.png)
+![](https://github.com/JavaTeamDraigoch/j-p-our-game/design/basicGrid20x20.png)
