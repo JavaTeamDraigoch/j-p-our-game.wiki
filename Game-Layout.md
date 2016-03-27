@@ -38,4 +38,4 @@ Diablo type [Java game](http://www.gametutorial.net/article/Java-game-framework)
     1. Exit
 
 ![](https://github.com/JavaTeamDraigoch/j-p-our-game/blob/master/design/BasicGrid-screen800x600.png)
-![](https://github.com/JavaTeamDraigoch/j-p-our-game/design/basicGrid20x20.png)
+![](https://github.com/JavaTeamDraigoch/j-p-our-game/blob/master/design/basicGrid20x20.png)
