@@ -4,8 +4,8 @@
     1. (do we see the whole map or a portion of it at a time?)
     1. plan for three levels for this project.
 
-* is this a labyrinth 
-    1. (get to tile x,y to get to the next level)(need spawn and exit tiles)
+* To get to next level: 
+    1. (labyrinth! get to tile x,y to get to the next level)(need spawn and exit tiles)
     1. (kill all monsters on level to go further game?)(need spawn tile)
     1. (do we have Fog of war?)
 
@@ -28,4 +28,3 @@ extra features:
 * player/ monster classes
 
 ![](https://github.com/JavaTeamDraigoch/j-p-our-game/blob/master/design/BasicGrid-screen800x600.png)
-
