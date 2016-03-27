@@ -1,41 +1,40 @@
 Diablo type [Java game](http://www.gametutorial.net/article/Java-game-framework) with [isometric](http://gamedevelopment.tutsplus.com/tutorials/creating-isometric-worlds-a-primer-for-game-developers--gamedev-6511) projection.
 
-* 800x600px total window, 780x450 map area, 10px border up and sides, the rest for menu.
-    1. (do we see the whole map or a portion of it at a time?)
-       -? just portion of map  
+* 800x600px total window, 780x450 map area (10x10 grid visible of 20x20 tile level), 10px border up and sides, the rest for menu.
+    1. level maps are 20x20 tiles, 10x10 tiles are visible on screen 
+    1. Fog of war
     1. plan for three levels for this project.
 
 * To get to next level: 
-    1. (is this a "labyrinth" i.e figure out how to get to tile x,y to get to the next level)(need spawn and exit tiles for player, spawn tiles for monsters)
+     
+    1. Level 1 - Corridor with few branches for "hidden" items. Defeat Boss to see exit tile. 
+    1. Level 2 - Labyrinth / full area clear => more experience/ the boss will be more equivalent     
+    1. Level 3 - Explorer Area / Hunt and kill'em all and go to boss or kill several monsters and go to the boss
 
-        
-    -? first level will be straight line with few branches for "hidden" items. At the end the Boss :) 
-        
-    -? second several branches something like labyrinth /full area clear => more experience/ the boss will be more equivalent
-       
-     -? last area ... without branches .... one big map /kill'em all and go to boss or kill several monsters and go to the boss
+* Players
+    1. Classes:
+          1.   Barbarian
+          1.   Witch
+    1. Attack:
+          1.   melee
+          1.   spell
+    1. Diagonal movement only
 
-    1. (or is this a "kill all monsters on level" to go further game?)(need spawn tile for player, spawn tiles for monsters)
-    1. (do we have Fog of war?)
-       
-      -? player see some light radius around itself
+* Enemies
+    1.  Crusher
+    1.  Wizard
+    1.  boss
 
-* players
-    1. ( 1 or 2?)
-    1. (what is the attack mode?)
-    1. (how do they move? number key pad?)
+* Drops 
+    1. Health
+    1. Sword
+    1. Wand
+    1. Armor
 
-* 3 types of bad guys
-    1. (easy, medium, hard?)
-
-* 3 types of helps 
-    1. (health boost, attack boost, random teleport)
-
-* 3 types of tiles 
-    1. (grass, wall, quicksand?)
-
-extra features:
-* weapon drops?
-* player/ monster classes
+* Tiles 
+    1. Grass
+    1. Sand
+    1. Wall (several types)
+    1. Exit
 
 ![](https://github.com/JavaTeamDraigoch/j-p-our-game/blob/master/design/BasicGrid-screen800x600.png)
