@@ -1,4 +1,4 @@
-* Diablo type game with isometric projection.[1](http://gamedevelopment.tutsplus.com/tutorials/creating-isometric-worlds-a-primer-for-game-developers--gamedev-6511)
+* Diablo type [Java game](http://www.gametutorial.net/article/Java-game-framework) with [isometric](http://gamedevelopment.tutsplus.com/tutorials/creating-isometric-worlds-a-primer-for-game-developers--gamedev-6511) projection.
 
 * 800x600px total window, 780x450 map area, 10px border up and sides, the rest for menu.
     1. (do we see the whole map or a portion of it at a time?)
