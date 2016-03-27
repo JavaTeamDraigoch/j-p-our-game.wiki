@@ -10,3 +10,5 @@ extra features:
 * weapon drops?
 * player/ monster classes
 
+![](https://github.com/JavaTeamDraigoch/j-p-our-game/blob/master/design/BasicGrid-screen800x600.png)
+
