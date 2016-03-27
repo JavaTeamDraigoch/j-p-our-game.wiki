@@ -2,7 +2,7 @@
 
 * 800x600px total window, 780x450 map area, 10px border up and sides, the rest for menu.
     1. (do we see the whole map or a portion of it at a time?)
-
+    1. plan for three levels for this project.
 
 * is this a labyrinth 
     1. (get to tile x,y to get to the next level)(need spawn and exit tiles)
