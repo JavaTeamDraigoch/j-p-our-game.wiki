@@ -1,1 +1,0 @@
-![](https://github.com/JavaTeamDraigoch/j-p-our-game/blob/master/design/basicClasses.png)
