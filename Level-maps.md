@@ -1,3 +1,6 @@
+![](https://github.com/JavaTeamDraigoch/j-p-our-game/blob/master/Code/JavaTeamDraigoch/src/resources/img/basicGrid20x20.png)
+![](https://github.com/JavaTeamDraigoch/j-p-our-game/blob/master/Code/JavaTeamDraigoch/src/resources/img/World-markup.png)
+
 Background Tile matrix: 20x20  
 
 0 - spawn tile  
