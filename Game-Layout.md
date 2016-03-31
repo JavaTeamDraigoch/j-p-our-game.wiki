@@ -1,5 +1,7 @@
 Diablo type [Java game](http://www.gametutorial.net/article/Java-game-framework) with [isometric](http://gamedevelopment.tutsplus.com/tutorials/creating-isometric-worlds-a-primer-for-game-developers--gamedev-6511) projection.
 
+Using [slick+lwjgl](https://www.youtube.com/playlist?list=PL210C2267A8922854)  
+
 * 800x600px total window, 780x450 map area (10x10 grid visible of 20x20 tile level), 10px border up and sides, the rest for menu.
     1. level maps are 20x20 tiles, 10x10 tiles are visible on screen (grapic bellow shows 15, which is out of date.)
     1. Fog of war
