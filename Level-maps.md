@@ -3,8 +3,8 @@ Background Tile matrix: 20x20
 0 - spawn tile  
 1 - grass tile  
 2 - quicksand tile  
-3 - path  
-4 -  
+3 - path-dirt  
+4 - stone  
 5 -   
 6 -  
 7 -  
