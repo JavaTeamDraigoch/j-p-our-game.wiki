@@ -39,7 +39,7 @@ Drops matrix 20x20
 1 - Health potion  
 2 - Sword  
 3 - Wand  
-4 -   
+4 - Armor
 5 -   
 6 -  
 7 -  
