@@ -1,4 +1,6 @@
 ![](https://github.com/JavaTeamDraigoch/j-p-our-game/blob/master/Code/JavaTeamDraigoch/src/resources/img/basicGrid20x20.png)
+
+Crop size for word object : 156px by 135px
 ![](https://github.com/JavaTeamDraigoch/j-p-our-game/blob/master/Code/JavaTeamDraigoch/src/resources/img/World-markup.png)
 
 Background Tile matrix: 20x20  
