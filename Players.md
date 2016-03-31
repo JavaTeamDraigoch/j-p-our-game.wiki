@@ -3,7 +3,7 @@
 Players can moved diagonally, and fight in the direction they are facing with 2 kinds of weapons - base and super.  
 
 Sprites are oriented (N)orth, (E)ast, (S)outh, (W)est.  
-Idle standing is [0] frame.  
+Idle standing is [0] frame.  (in the last facing direction)
 Animation for walk is [0-1-2] loop.  
 Animation for fight is [0-A1-A2] loop.  
 
