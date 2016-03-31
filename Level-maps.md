@@ -44,10 +44,10 @@ Drops matrix 20x20
 3 - Wand  
 4 - Armor  
 5 -   
-6 - Spawn Boss functionality 
-7 - Spawn Monster Functionality (randomize melee/mage spawn)
-8 - Exit Functionality  
-9 - Spawn Hero Here Functionality 
+6 - Spawn Boss functionality   
+7 - Spawn Monster Functionality (randomize melee/mage spawn)  
+8 - Exit Functionality    
+9 - Spawn Hero Here Functionality   
 
 
 [[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]  
