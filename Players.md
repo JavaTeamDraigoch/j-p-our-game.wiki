@@ -7,6 +7,8 @@ Idle standing is [0] frame.  (in the last facing direction)
 Animation for walk is [0-1-2] loop.  
 Animation for fight is [0-A1-A2] loop.  
 
+Crop size for hero/enemy images : 156px by 180px
+
 Currently there is no provision for graphic change on drop pickup.
 
   
