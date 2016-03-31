@@ -3,7 +3,7 @@ Background Tile matrix: 20x20
 0 - spawn tile  
 1 - grass tile  
 2 - quicksand tile  
-3 - path
+3 - path  
 4 -  
 5 -   
 6 -  
@@ -39,7 +39,7 @@ Drops matrix 20x20
 1 - Health potion  
 2 - Sword  
 3 - Wand  
-4 - Armor
+4 - Armor  
 5 -   
 6 -  
 7 -  
