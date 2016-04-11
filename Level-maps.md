@@ -1,7 +1,7 @@
 ![](https://github.com/JavaTeamDraigoch/j-p-our-game/blob/master/Code/JavaTeamDraigoch/src/resources/img/basicGrid20x20.png)
 
 Crop size for word object : 156px by 135px
-![](https://github.com/JavaTeamDraigoch/j-p-our-game/blob/master/Code/JavaTeamDraigoch/src/resources/img/World-markup.png)
+![](https://github.com/JavaTeamDraigoch/j-p-our-game/blob/master/design/World-markup.png)
 
 Background Tile matrix: 20x20  
 
@@ -76,5 +76,12 @@ Drops matrix 20x20
 
 Level 1
 
-![](https://github.com/JavaTeamDraigoch/j-p-our-game/blob/master/design/Level1-Mockup.png)
+![](https://github.com/JavaTeamDraigoch/j-p-our-game/blob/master/design/Level1-Markup.png)
 
+Level 2
+
+![](https://github.com/JavaTeamDraigoch/j-p-our-game/blob/master/design/Level2-Markup.png)
+
+Level 3
+
+![](https://github.com/JavaTeamDraigoch/j-p-our-game/blob/master/design/Level3-Markup.png)
