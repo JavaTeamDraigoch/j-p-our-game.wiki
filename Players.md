@@ -12,5 +12,9 @@ Animation for fight is [0-A1-A2] loop.
 
 Currently there is no provision for graphic change on drop pickup.
 
-  
+Player-Melee
+![](https://github.com/JavaTeamDraigoch/j-p-our-game/blob/master/Code/JavaTeamDraigoch/src/resources/img/Player-Melee-Red.png)
 
+
+Enemy-Melee![](https://github.com/JavaTeamDraigoch/j-p-our-game/blob/master/Code/JavaTeamDraigoch/src/resources/img/Enemy-Melee-Teal.png)
+  
