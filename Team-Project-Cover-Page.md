@@ -1,14 +1,20 @@
-Team Draigoch
+# Team Draigoch
 
 Project synopsis: attempted to create a Diablo-type game
 
-Team members:
+# Team members:
 
 TeodorDimitrov	(Library implementation, code structure, menu)
+
 radi81	
+
 rumen91sl
+
 mpopova
+
 iozzilina (sprites and level backgrounds)
+
 alexei.tcekov (player and enemy movement)
+
 
 
